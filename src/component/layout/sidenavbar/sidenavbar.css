@@ -1,0 +1,62 @@
+ul.sidenavbarSection{
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    padding-left: var(--px16);
+    margin-top: var(--px16);
+}
+ul.sidenavbarSection li{
+    padding: 0.2rem 0;
+}
+ul.sidenavbarSection li .sidenavbarLink{
+    text-decoration: none;
+    cursor: pointer;
+    font-size: var(--px18);
+    line-height: var(--px26);
+    color: var(--whiteColor);
+    display: flex;
+    align-items: center;
+    gap: var(--px4);
+    padding: var(--px8) var(--px16);
+}
+ul.sidenavbarSection li .sidenavbarLink.active{
+    background-color: #fff;
+    color: #000;
+    border-top-left-radius: var(--px4);
+    border-bottom-left-radius: var(--px4);
+}
+ul.sidenavbarSection li .sidenavbarLink i{
+      font-size: var(--px24);  
+}
+
+
+
+/* ── Submenu ──────────────────────────────────────── */
+.submenu {
+  list-style: none;
+  padding: 0 0 0 var(--px12);
+  margin: 0;
+  background: rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease-in-out;
+
+}
+
+.submenu .sidenavbarLink {
+  padding-left: 42px;       /* indent under parent */
+  font-size: var(--px16);
+  line-height: var(--px24);
+}
+
+/* Arrow icon */
+.submenu-arrow {
+  margin-left: auto;
+  font-style: normal;
+  font-size: var(--px22);
+  display: inline-block;
+  transition: transform 0.25s ease-in-out;
+}
+
+.submenu-arrow.open {
+  transform: rotate(90deg);  /* rotates when open */
+}

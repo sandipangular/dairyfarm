@@ -1,0 +1,31 @@
+{
+  "adminMenu": [
+    {
+      "name": "Dashboard",
+      "path": "/admin/dashboard",
+      "icon": "icon-dashboard"
+    },
+    {
+      "name": "Configurations",
+      "path": "#",
+      "icon": "icon-settings",
+      "submenu": [
+        { "name": "General Settings",   "path": "/admin/configurations/general",         "icon": "icon-general"   },
+        { "name": "Milk Settings",      "path": "/admin/configurations/milk-settings",   "icon": "icon-milk"      },
+        { "name": "Delivery Setup",     "path": "/admin/configurations/delivery",        "icon": "icon-delivery"  },
+        { "name": "Milk Quantity",      "path": "/admin/configurations/milk-quantity",   "icon": "icon-quantity"  },
+        { "name": "Milk Rate",          "path": "/admin/configurations/milk-rate",       "icon": "icon-rate"      },
+        { "name": "Delivery Boys",      "path": "/admin/configurations/delivery-boys",   "icon": "icon-boy"       },
+        { "name": "Delivery Time Slot", "path": "/admin/configurations/time-slot",       "icon": "icon-time"      },
+        { "name": "Payment Settings",   "path": "/admin/configurations/payment",         "icon": "icon-payment"   },
+        { "name": "Holiday Setup",      "path": "/admin/configurations/holiday",         "icon": "icon-holiday"   },
+        { "name": "User Roles",         "path": "/admin/configurations/roles",           "icon": "icon-role"      }
+      ]
+    },
+    { "name": "Users", "path": "/admin/users", "icon": "icon-settings" },
+    { "name": "Products", "path": "#", "icon": "icon-settings" },
+    { "name": "Settings", "path": "/admin/settings", "icon": "icon-settings" },
+    { "name": "Invoice", "path": "#", "icon": "icon-settings" },
+    { "name": "Report", "path": "#", "icon": "icon-settings" }
+  ]
+}

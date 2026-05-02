@@ -1,0 +1,77 @@
+
+:root {
+
+    font-size: 16px;
+
+  --px1: 0.0625vw;
+  --px2: 0.125vw;
+  --px3: 0.1875vw;
+  --px4: 0.25vw;
+  --px5: 0.3125vw;
+  --px6: 0.375vw;
+  --px7: 0.4375vw;
+  --px8: 0.5vw;
+  --px9: 0.5625vw;
+  --px10: 0.625vw;
+
+  --px11: 0.6875vw;
+  --px12: 0.75vw;
+  --px13: 0.8125vw;
+  --px14: 0.875vw;
+  --px15: 0.9375vw;
+  --px16: 1vw;
+  --px17: 1.0625vw;
+  --px18: 1.125vw;
+  --px19: 1.1875vw;
+  --px20: 1.25vw;
+
+  --px21: 1.3125vw;
+  --px22: 1.375vw;
+  --px23: 1.4375vw;
+  --px24: 1.5vw;
+  --px25: 1.5625vw;
+  --px26: 1.625vw;
+  --px27: 1.6875vw;
+  --px28: 1.75vw;
+  --px29: 1.8125vw;
+  --px30: 1.875vw;
+
+  --px31: 1.9375vw;
+  --px32: 2vw;
+  --px33: 2.0625vw;
+  --px34: 2.125vw;
+  --px35: 2.1875vw;
+  --px36: 2.25vw;
+  --px37: 2.3125vw;
+  --px38: 2.375vw;
+  --px39: 2.4375vw;
+  --px40: 2.5vw;
+
+  --px41: 2.5625vw;
+  --px42: 2.625vw;
+  --px43: 2.6875vw;
+  --px44: 2.75vw;
+  --px45: 2.8125vw;
+  --px46: 2.875vw;
+  --px47: 2.9375vw;
+  --px48: 3vw;
+
+  --w100{
+    width: 100%;
+  }
+
+  --sectionBg:#f3f6f9;
+  --color:#181818;
+  --primaryTextColor:#181818;
+
+  --whiteColor:#fff;
+
+  --linkColor:#0d6efd;
+  --paginationBgActive:#0d6efd;
+  --paginationColorActive:#fff;
+
+  --tableHeaderBgColor:#f2f2f2;
+
+  --tableborderColor:#c5c5c5;
+  --iconColor:#585858;
+}

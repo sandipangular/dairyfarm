@@ -1,0 +1,16 @@
+.header-nav{
+    gap: var(--px8);
+}
+ .nav-item .nav-link i {
+    font-size: var(--px24);
+}
+._userDropdown a,
+.header-nav .nav-item .nav-link a{
+    display: flex;
+    align-items: center; 
+}
+._userDropdown {
+    display: flex;
+    align-items: center;
+    gap: var(--px4);
+}

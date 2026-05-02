@@ -1,0 +1,15 @@
+.dashbaordChartWrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 2 columns */
+    gap: 1rem;
+}
+.cardWrapper{
+    width: 100%;
+    background-color: #ffffff;
+    padding: var(--px24);
+    border-radius: var(--px4);
+}
+.chart-wrapper canvas{
+    width: 100% !important;
+    height: 100% !important;
+}

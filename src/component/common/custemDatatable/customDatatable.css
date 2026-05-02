@@ -1,0 +1,117 @@
+.table{
+    border: var(--px1) solid var(--tableborderColor) !important;
+    border-radius: var(--px6);
+}
+.table thead tr th{
+    background-color: var(--tableHeaderBgColor);
+    font-size: var(--px16);
+    font-weight: 500;
+    line-height: var(--px24);   
+    vertical-align: top;
+
+}
+.customTableHeader{
+    display: flex;
+    gap: var(--px6);
+    flex-direction: column;
+}
+.customTableHeader .filterInput{
+    width: 100%;
+    padding: var(--px4) var(--px8);
+    font-size: 13px;
+    border: var(--px1) solid var(--tableborderColor) !important;
+    border-radius: var(--px4);
+}
+
+.table tbody tr td{
+    font-size: var(--px16);
+    line-height: var(--px24); 
+}
+.table tbody tr td{
+    border-bottom: var(--px1) solid var(--tableborderColor) !important;
+}
+.pagination-wrapper{
+    display: flex;
+    align-items: center;   
+    justify-content: space-between;
+}
+.pagination-wrapper .pagination-info{
+     font-size: var(--px16);
+    line-height: var(--px24);
+    color: var(--primaryTextColor);   
+}
+.pagination-controls{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: var(--px6);
+}
+.pagination-controls .page-btn{
+    padding: var(--px4) var(--px8);
+    font-size: var(--px16);
+    line-height: var(--px24);
+    color: var(--primaryTextColor);   
+    font-weight: 500;
+    text-decoration: none;
+    background: var(--whiteColor);
+    border-radius: var(--px4);
+    min-width: var(--px28);
+    text-align: center;
+}
+
+.pagination-controls .page-btn.active{
+    background-color: var(--paginationBgActive);
+    color: var(--paginationColorActive);
+}
+.tableAction{
+    display: flex;
+    align-items: center;
+    gap:var(--px8)
+}
+.tableAction span{
+    font-size: var(--px22);
+    color:var(--iconColor)
+}
+
+/* ── Toggle Switch ─────────────────────────────── */
+.toggle-switch {
+  position: relative;
+  display: inline-block;
+  width: 40px;
+  height: 22px;
+  cursor: pointer;
+}
+
+.toggle-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.toggle-slider {
+  position: absolute;
+  inset: 0;
+  background: #ccc;
+  border-radius: 22px;
+  transition: 0.3s;
+}
+
+.toggle-slider::before {
+  content: "";
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  left: 3px;
+  bottom: 3px;
+  background: #fff;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.toggle-switch input:checked + .toggle-slider {
+  background: #534AB7;
+}
+
+.toggle-switch input:checked + .toggle-slider::before {
+  transform: translateX(18px);
+}
