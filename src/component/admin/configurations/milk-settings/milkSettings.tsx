@@ -1,25 +1,64 @@
-const MilkSettingsForm = () => {
+import { useNavigate } from "react-router-dom";
+import CustemDatatable from "../../../common/custemDatatable/custemDatatable";
+
+const MilkSetting = () => {
+ 
+   const navigateURL = useNavigate();
+
+  const tableHeaders =[
+      { key: "id", label: "ID", isfilter: false },
+      { key: "type", label: "Milk Type", isfilter: false },
+      { key: "fat", label: "Fat %", isfilter: false },
+      { key: "SNF", label: "SNF", isfilter: false },
+      { key: "minfat", label: "Min Fat Accepted", isfilter: false },
+      { key: "maxfat", label: "Max Fat Accepted", isfilter: false },
+      { key: "measurementUnit", label: "Measurement Unit", isfilter: false },
+      { key: "collectionTime", label: "Collection Time", isfilter: false },
+      { key: "action", label: "Action", isfilter: false }
+  ]
+
+  const tableData =[
+    {
+      id:1,
+      type:'buffalo milk',
+      fat:7,
+      SNF:9,
+      minfat:7,
+      maxfat:9,
+      measurementUnit:'liter',
+      collectionTime:'Morning',
+      action: [{ type: "view" }, { type: "edit" }, { type: "delete" }],
+    }
+    
+  ]
+
+
+  const handleTableAction = (type: any, row: any) => {
+    console.log("Action:", type);
+    console.log("Row Data:", row);
+    if (type == "delete") {
+      //setconfirmModalVisible(true);
+    }
+  };
+
+  const createMilkSetting = () =>{
+    navigateURL('/admin/configurations/milk-settings/add-edit');
+  }
+
+  
   return (
-    <form>
-      <select name="milkType">
-        <option value="cow">Cow Milk</option>
-        <option value="buffalo">Buffalo Milk</option>
-        <option value="mixed">Mixed</option>
-      </select>
-      <input  type="number" name="defaultFatPercent"  placeholder="Default Fat %"         />
-      <input  type="number" name="defaultSnfPercent"  placeholder="Default SNF %"         />
-      <input  type="number" name="minFatAccepted"     placeholder="Min Fat Accepted"       />
-      <input  type="number" name="maxFatAccepted"     placeholder="Max Fat Accepted"       />
-      <select name="measurementUnit">
-        <option value="liter">Litre</option>
-        <option value="kg">Kilogram</option>
-      </select>
-      <select name="collectionTime">
-        <option value="morning">Morning</option>
-        <option value="evening">Evening</option>
-        <option value="both">Both</option>
-      </select>
-    </form>
+    <div className="sectionWrapper">
+      <div className="PageActionWrapper">
+        <a onClick={createMilkSetting}>
+          <i className="icon-add_circle"></i> Create Milk Setting
+        </a>
+      </div>
+      <CustemDatatable
+        header={tableHeaders}
+        onActionClick={handleTableAction}
+        tableItems={tableData}
+      ></CustemDatatable>
+    </div>
   );
-};
-export default MilkSettingsForm;
+}
+  export default MilkSetting;

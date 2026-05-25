@@ -1,26 +1,62 @@
-const MilkRateForm = () => {
-  return (
-    <form>
-      <select name="milkType">
-        <option value="cow">Cow Milk</option>
-        <option value="buffalo">Buffalo Milk</option>
-      </select>
-      <input  type="number" name="ratePerLitre"      placeholder="Rate Per Litre (₹)"      />
-      <input  type="number" name="ratePerKg"         placeholder="Rate Per Kg (₹)"         />
-      <input  type="date"   name="effectiveFrom"     placeholder="Effective From Date"      />
-      <input  type="date"   name="effectiveTo"       placeholder="Effective To Date"        />
-      <select name="billingCycle">
-        <option value="daily">Daily</option>
-        <option value="weekly">Weekly</option>
-        <option value="monthly">Monthly</option>
-      </select>
-      <select name="rateType">
-        <option value="fixed">Fixed Rate</option>
-        <option value="fatBased">Fat Based Rate</option>
-      </select>
-      <input  type="number" name="discountPercent"   placeholder="Discount % (optional)"   />
-    </form>
-  );
-};
+import { useNavigate } from "react-router-dom";
+import CustemDatatable from "../../../common/custemDatatable/custemDatatable";
 
-export default MilkRateForm;
+const MilkRate = () => {
+ 
+   const navigateURL = useNavigate();
+
+  const tableHeaders =[
+      { key: "id", label: "ID", isfilter: false },
+      { key: "ratePerLitre", label: "Rate Per Litre", isfilter: false },
+      { key: "effectiveFromDate", label: "Effective From Date", isfilter: false },
+      { key: "effectiveEndDate", label: "Effective To Date", isfilter: false },
+      { key: "billingCycle", label: "Billing Cycle", isfilter: false },
+      { key: "rateType", label: "Rate Type", isfilter: false },
+      { key: "discountPercent", label: "Discount Percent", isfilter: false },
+      { key: "action", label: "Action", isfilter: false }
+  ]
+
+  const tableData =[
+    {
+      id:1,
+      ratePerLitre:'buffalo milk',
+      effectiveFromDate:7,
+      effectiveEndDate:9,
+      billingCycle:7,
+      rateType:9,
+      discountPercent:'liter',
+      action: [{ type: "view" }, { type: "edit" }, { type: "delete" }],
+    }
+    
+  ]
+
+
+  const handleTableAction = (type: any, row: any) => {
+    console.log("Action:", type);
+    console.log("Row Data:", row);
+    if (type == "delete") {
+      //setconfirmModalVisible(true);
+    }
+  };
+
+  const createMilkSetting = () =>{
+    navigateURL('/admin/configurations/milk-rate/add-edit');
+  }
+
+  
+  return (
+    <div className="sectionWrapper">
+      <div className="PageActionWrapper">
+        <a onClick={createMilkSetting}>
+          <i className="icon-add_circle"></i> Create Milk Rate setup
+        </a>
+      </div>
+      <CustemDatatable
+        header={tableHeaders}
+        onActionClick={handleTableAction}
+        tableItems={tableData}
+      ></CustemDatatable>
+    </div>
+  );
+}
+  export default MilkRate;

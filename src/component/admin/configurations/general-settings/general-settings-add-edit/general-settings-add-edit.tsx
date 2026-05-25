@@ -1,9 +1,10 @@
 import { CCol, CContainer, CRow } from "@coreui/react";
 import Button from "../../../../common/Button";
-import { useForm } from "react-hook-form";
 
 const GeneralSettingsFormAddEdit = () => {
-    
+
+  
+
   return (
     <div className="sectionWrapper">
       <form>
@@ -83,12 +84,12 @@ const GeneralSettingsFormAddEdit = () => {
                 </select>
             </CCol> */}
           </CRow>
-          <CRow xs={{ cols: 1, gutter: 2 }} lg={{ cols: 3, gutter: 3 }}>
-            <CCol>
-              <Button
+          <CRow className="justify-content-end" xs={{ cols: 1, gutter: 2 }} lg={{ cols: 3, gutter: 3 }}>
+            <CCol className="justify-content-end d-flex">
+              <Button 
                 type="submit"
-                text="Login"
-                className="btn btn-primary w-100 mt-4"
+                text="Submit"
+                className="btn btn-primary mt-4"
               >
                 {" "}
               </Button>
